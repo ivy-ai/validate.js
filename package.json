@@ -11,7 +11,7 @@
   },
   "scripts": {
     "test": "grunt test",
-    "build2": "grunt build",
+    "build": "grunt build",
     "watch": "grunt watch",
     "docs": "grunt docco"
   },
